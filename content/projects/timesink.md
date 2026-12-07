@@ -32,12 +32,31 @@ By default it stores the app name, not window or page titles. In terminals it st
 
 An Android app with the same terminal look. It can record the phone's own app use (off until you allow it) and pauses when the battery is low.
 
+{{< phones >}}
+{{< phone src="timesink-android-today.png" alt="the Today view with category, application and site bars" caption="today (demo data)" >}}
+{{< phone src="timesink-android-week.png" alt="the 7 days view with an hour-by-day heatmap" caption="a week by day and hour" >}}
+{{< phone src="timesink-android-alltime.png" alt="the All time view with totals by month" caption="months of history" >}}
+{{< /phones >}}
+
+Rename apps and websites and sort them into your own categories, right on the phone.
+
+{{< phones >}}
+{{< phone src="timesink-android-app-edit.png" alt="editing an application's name and category" caption="apps" >}}
+{{< phone src="timesink-android-site-edit.png" alt="editing a website's name and category" caption="websites" >}}
+{{< /phones >}}
+
+On a foldable it uses the whole screen.
+
+{{< shot src="timesink-android-unfolded-today.png" alt="timesink unfolded: categories, applications and sites on the left, timeline and listening on the right" caption="today, unfolded" >}}
+
+{{< shot src="timesink-android-unfolded-custom.png" alt="timesink unfolded showing a custom date range" caption="any date range, unfolded" >}}
+
 ## How they connect
 
 Syncing without a cloud service is a big reason I built it. Each device uploads its own data and downloads the others'.
 
 ```text
-  timesink (desktop)  <─────>  your CouchDB  <─────> timesink (android)
+  timesink (desktop) <───>  your CouchDB  <───> timesink (android)
                            (optional, your server)
 
   both built on timesink-core, one engine written in Rust
