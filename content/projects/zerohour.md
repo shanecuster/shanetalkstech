@@ -34,12 +34,26 @@ Keyboard driven. `a` adds, `Space` completes, `u` undoes, `?` shows every key.
 
 A native Android app with the same terminal look and themes. Swipe right to finish a task, swipe left to delete it (it asks first), and pull down to sync.
 
+{{< phones >}}
+{{< phone src="zerohour-android-tasks.png" alt="the Tasks tab with priorities, due times and repeat markers" caption="tasks (demo data)" >}}
+{{< phone src="zerohour-android-events.png" alt="the Events tab with day countdowns" caption="events, counting down" >}}
+{{< phone src="zerohour-android-stats.png" alt="the Stats tab with a weekly completions chart" caption="stats" >}}
+{{< /phones >}}
+
+Repeats and reminders can be as specific as you need.
+
+{{< phones >}}
+{{< phone src="zerohour-android-repeat.png" alt="editing an event that repeats on the 4th Thursday of November" caption="the 4th Thursday" >}}
+{{< phone src="zerohour-android-weekday.png" alt="editing a task that repeats Monday to Thursday at 2 PM" caption="chosen weekdays" >}}
+{{< phone src="zerohour-android-reminders.png" alt="the reminders settings with a lead time" caption="reminders" >}}
+{{< /phones >}}
+
 ## How they connect
 
 I built zerohour so my list could follow me between devices without a cloud service. Both apps share one Rust engine, and with sync on they meet at a CouchDB database on your own server.
 
 ```text
-  zerohour (terminal) <─────>  your CouchDB  <─────> zerohour (android)
+  zerohour (terminal) <───>  your CouchDB  <───> zerohour (android)
                            (optional, your server)
 
   both built on zerohour-core, one engine written in Rust
