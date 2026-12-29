@@ -14,7 +14,8 @@ No accounts, no ads, no tracking. Free software under the MIT licence.
 
 ## What it does
 
-- **Tasks and events in one view.** Priorities, notes and due times.
+- **Tasks and events in one view.** Priorities, due times, notes and an optional location.
+- **Undo.** Take back a Done or a delete before it syncs.
 - **Countdowns that repeat.** Add a birthday once and it rolls over every year.
 - **Flexible repeats.** Chosen weekdays, every few weeks, or something like the 4th Thursday of November.
 - **Multi-day events.** A daily reminder from the first day to the last.
@@ -24,7 +25,7 @@ No accounts, no ads, no tracking. Free software under the MIT licence.
 
 ## On the desktop
 
-Keyboard driven. `a` adds, `Space` completes, `u` undoes, `?` shows every key.
+Keyboard driven. `a` adds, `Space` completes, `u` undoes, `?` shows every key. `N` cycles how notes appear: hidden, previewed in the list, or in a detail panel.
 
 {{< shot src="zerohour-tui-stats.png" alt="the zerohour statistics screen with summary cards and a weekly bar chart" caption="statistics (demo data)" >}}
 
@@ -32,7 +33,7 @@ Keyboard driven. `a` adds, `Space` completes, `u` undoes, `?` shows every key.
 
 ## On your phone
 
-A native Android app with the same terminal look and themes. Swipe right to finish a task, swipe left to delete it (it asks first), and pull down to sync.
+A native Android app with the same terminal look and themes. Swipe right to finish a task, swipe left to delete it (it asks first), and pull down to sync. Locations and notes show under each title, and an error log under About stays on your phone until you choose to share it.
 
 {{< phones >}}
 {{< phone src="zerohour-android-tasks.png" alt="the Tasks tab with priorities, due times and repeat markers" caption="tasks (demo data)" >}}
@@ -60,7 +61,7 @@ I built zerohour so my list could follow me between devices without a cloud serv
 ```
 
 - **What travels:** tasks, events and completion history.
-- **When:** in the terminal, at startup and when you press `r`. On Android, when you ask, or at launch if you switch that on.
+- **When:** in the terminal, at startup and when you press `r`, once sync is set up. On Android, when you ask, or at launch if you switch that on.
 - **Who sees it:** you, and anyone who administers your server. Data is stored there unencrypted. Nothing is sent to me.
 
 ## Install
