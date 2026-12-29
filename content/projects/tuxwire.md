@@ -10,11 +10,13 @@ No accounts, no ads, no tracking. Free software under the MIT licence.
 
 [Install](#install) · [Google Play](https://play.google.com/store/apps/details?id=com.shanetalkstech.tuxwire) · F-Droid (coming soon) · [Source on GitHub](https://github.com/shanecuster/tuxwire)
 
-{{< shot src="tuxwire-tui-main.png" alt="tuxwire in the terminal: topics on the left, articles on the right, a key legend below" caption="the terminal version, with topics on the left and articles on the right" >}}
+{{< shot src="tuxwire-tui-main.png" alt="tuxwire in the terminal: a sidebar on the left, articles on the right" caption="the terminal version" >}}
 
 ## What it does
 
-- **Feeds by topic.** Group RSS and Atom feeds into topics you choose, then browse topic, source, article.
+- **Feeds with topics.** One A to Z list of your RSS and Atom feeds, with unread counts. Filter it by topic when you want to.
+- **See what's new.** Freshly fetched articles are marked in blue until you read them.
+- **Stats.** What you've read, your streak, and your top topics and sources.
 - **Save and add notes.** Keep an article with your own note, and export everything to one Markdown file.
 - **Read later.** Stash a link now, decide later.
 - **Import and export.** Move your feed list in or out with OPML.
@@ -23,7 +25,7 @@ No accounts, no ads, no tracking. Free software under the MIT licence.
 
 ## On the desktop
 
-Keyboard driven. `Enter` reads an article, `s` saves it, `n` adds a note.
+Keyboard driven. `Enter` reads an article, `s` saves it, `n` adds a note, `N` refreshes every feed, `g` shows stats and `?` lists every key.
 
 {{< shot src="tuxwire-tui-reading.png" alt="reading an article inside the terminal with w3m" caption="reading an article without leaving the terminal (needs w3m, otherwise it opens in your browser)" >}}
 
@@ -31,10 +33,10 @@ Keyboard driven. `Enter` reads an article, `s` saves it, `n` adds a note.
 
 ## On your phone
 
-A native Android app with the same look. The bars are pinned top and bottom so everything sits under your thumb.
+A native Android app with the same look. The bars are pinned top and bottom so everything sits under your thumb. Share a page from your browser to read it later, save it or add it as a feed. Press and hold a feed to rename it or change its topic. On a foldable or tablet, feeds and articles sit side by side. If something goes wrong, an error log under About stays on your phone until you choose to share it.
 
 {{< phones >}}
-{{< phone src="tuxwire-android-feeds.png" alt="the Android feed list grouped by topic" caption="feeds, by topic" >}}
+{{< phone src="tuxwire-android-feeds.png" alt="the Android feed list with each feed's topic" caption="feeds" >}}
 {{< phone src="tuxwire-android-note.png" alt="a saved article with a note on Android" caption="saved, with notes" >}}
 {{< phone src="tuxwire-android-stats.png" alt="the Stats tab on Android" caption="reading stats" >}}
 {{< /phones >}}
@@ -50,7 +52,7 @@ Both apps are built on one shared Rust engine, so they behave the same. Turn on 
   both built on tuxwire-core, one engine written in Rust
 ```
 
-- **What travels:** saved articles, notes and read-later links.
+- **What travels:** saved articles, notes and read-later links. Your feed list and read marks can too, each with its own switch.
 - **When:** when you ask it to, never in the background.
 - **Who sees it:** only you. Nothing is sent to me.
 

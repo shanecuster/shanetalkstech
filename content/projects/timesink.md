@@ -16,11 +16,13 @@ No accounts, no ads. Your data stays yours. Free software under the MIT licence.
 
 - **Counts what you're using.** Only the focused window, and not while you're idle.
 - **Many views.** Today, 7 and 30 days, year, all time, week, quarter or custom dates.
+- **Trends.** Compare with the period before, and see records and daily bars split by category.
 - **Categories.** Group apps and websites however you like.
 - **Listening time.** Tracked separately from focus time.
 - **Website time.** Optional Zen and Firefox extension, main domain only.
 - **Exports.** CSV, JSON, Markdown or HTML.
 - **Optional sync.** To a CouchDB server you run yourself.
+- **Device control.** Show or hide devices, flag test ones, or remove old ones.
 
 ## On the desktop
 
@@ -63,7 +65,7 @@ Syncing without a cloud service is a big reason I built it. Each device uploads 
 ```
 
 - **What travels:** app, listening and website time, plus your names and categories. Never window titles.
-- **When:** when you ask, or in the background if you turn that on.
+- **When:** when you ask. The phone also syncs when the app opens (you can switch that off) and when you pull down. Background updates are opt-in.
 - **Who sees it:** you, and anyone who administers your server. Nothing is sent to me.
 
 ## Install
